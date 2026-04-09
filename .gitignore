@@ -1,0 +1,28 @@
+# Binary output
+bin/disk-knife
+
+# Reports
+reports/*.json
+reports/*.txt
+
+# Logs
+log/*.log
+
+# OS files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Go
+go.sum
+vendor/
+
+# Temporary files
+*.tmp
+*.bak
